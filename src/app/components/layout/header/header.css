@@ -1,7 +1,25 @@
-.header {
-  background-color: #1976d2;
-  color: white;
-  padding: 1rem;
+header {
+  background-color: linear-gradient(90deg, #111827, #1f2937); /* rojo vino */
+  color: #C5A253;           /* dorado para el texto */
   text-align: center;
-  font-family: Arial, sans-serif;
+  padding: 1rem;
+  font-weight: bold;
+  
+  /* Estilo distintivo para el nombre Urban Bite */
+.logo {
+  font-family: 'Pacifico', cursive; /* Fuente manuscrita elegante */
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #ff4b2b; /* Naranja rojizo vibrante */
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.logo:hover {
+  color: #ff6f61; /* Tono más suave al pasar el mouse */
+  transform: scale(1.1);
+}
+
 }

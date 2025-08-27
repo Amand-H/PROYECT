@@ -1,10 +1,15 @@
-.footer {
-  background-color: #1976d2;
-  color: white;
-  padding: 0.8rem;
-  text-align: center;
-  font-family: Arial, sans-serif;
-  position: fixed;
-  bottom: 0;
+footer {
   width: 100%;
+  background-color: #A81D3A; /* Rojo vino */
+  color: #C5A253;           /* Dorado */
+  padding: 1rem 0;
+  text-align: center;
+}
+
+footer p {
+  font-size: 0.875rem; /* ~14px */
+}
+
+footer span {
+  font-weight: 600; /* Semi bold */
 }
